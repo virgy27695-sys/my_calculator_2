@@ -5,7 +5,7 @@
 		<meta charset="utf-8">
 	</head>
 	<body>
-		<h1>Calculadora Virginia Molina</h1>
+		<h1>Calculadora Virginia Molina Bellido</h1>
 		Number:
 		<input type="text" id="n1">
 		<p>
@@ -13,6 +13,7 @@
 			<button onclick="square()"> x^2 </button>
 			<button onclick="inverse()"> 1/x </button>
 
+			<button onclick="sine()"> sin </button>
 		</p>
 		<script type="text/javascript">
 			function cube() {
@@ -28,7 +29,10 @@
     			num.value = 1 / num.value;
 			}
 
-
+			function sine() {
+				var num = document.getElementById("n1");
+				num.value = Math.sin(num.value);
+			}
 		</script>
 	</body>
 </html>
